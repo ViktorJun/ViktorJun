@@ -60,9 +60,3 @@
 - Demo: [currency-converter-jade-chi.vercel.app](https://currency-converter-jade-chi.vercel.app)
 
 **Стек:** React, TypeScript, Vite, React Router, Zustand, React Hook Form, Zod, MUI, Tailwind CSS, Vitest, Testing Library, json-server, Vercel.
-
-## 📊 GitHub статистика
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ViktorJun&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ViktorJun&layout=compact&theme=tokyonight)
